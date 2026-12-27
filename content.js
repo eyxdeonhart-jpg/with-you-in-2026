@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "unlockAt": "2026-12-30T20:00:00.000+00:00",
+  "unlockAt": "2026-12-30T13:00:00.000+00:00",
   "months": [
     {
       "name": "January",
@@ -11,31 +11,72 @@ window.SITE_CONTENT = {
       "name": "February",
       "title": "Februari",
       "message": "bulan februari setelah ldr akhirnya ketemu juga, meski ga lama yaa. but happy sih. meski ad beberapa masalah lagi. but its okay, lah yaa... masih belajar jadi yang terbaik... ",
-      "photos": []
+      "photos": [
+        {
+          "src": "assets/photos/1798386386392-470275.jpg",
+          "caption": ""
+        },
+        {
+          "src": "assets/photos/1798386390615-470276.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "name": "March",
       "title": "Maret",
       "message": "bulan maret?! kita ga ldr lagii!! dam kita sering ketemu, meski ga ada foto berdua ya.. yang penting aku inget kalo kita pernah keluar berdua aja deh, meski motornya satu seorang hehe.. but di bulan maret kita saling belajar tentang masa lalu masing masing. trauma dan tragedi. meski itu hal buruk kita sebagai pasangan ",
-      "photos": []
+      "photos": [
+        {
+          "src": "assets/photos/1798386394608-470301.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "name": "April",
       "title": "April",
       "message": "bulan aprilll yaahh masih sama dengan masalah utamanya, sering ilang ilangan, dan masih belajar.. buat sama sama ga cape, sama sama saling memahami, lagi. ",
-      "photos": []
+      "photos": [
+        {
+          "src": "assets/photos/1798386397773-470288.jpg",
+          "caption": ""
+        },
+        {
+          "src": "assets/photos/1798386401679-470290.jpg",
+          "caption": ""
+        },
+        {
+          "src": "assets/photos/1798386405910-468312.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "name": "May",
       "title": "Mei",
       "message": "bulan mei yaahh masih samah. mungkin ada perubahan mungkin ga terlalu keliatan but kita udah jarang berkelahi, dan yap. aku lulus di bulan ini. ",
-      "photos": []
+      "photos": [
+        {
+          "src": "assets/photos/1798386414168-446117.jpg",
+          "caption": ""
+        },
+        {
+          "src": "assets/photos/1798386420001-446016.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "name": "June",
       "title": "Juni",
       "message": "\nbulan juni, yaa sejauh ini bulan juni bulan terberat. dimana kita udah sama sama lelah, disisi lain kamu lelah dengan sifat ku dan sisi aku aku juga lelah dnegan sifat mu yang ga pernah bisa berubah buat pahamin aku + aku juga lagi dapet msalah keluarga. disini aku paham, ga semua masalah harus di lakuin dengan hal yang sama. but.. if i don't do it aku bakalan ngerasain sakitnya sendiri... dan kamu memutuskan hal yang paling berat.. dan mungkin tuhan ga mau kita.. udahan? meski begitu semuanya udah ga sama lagi.",
-      "photos": []
+      "photos": [
+        {
+          "src": "assets/photos/1798386424711-468283.jpg",
+          "caption": ""
+        }
+      ]
     },
     {
       "name": "July",
