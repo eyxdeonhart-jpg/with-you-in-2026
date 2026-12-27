@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d12">
+  <title>With You in 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main id="app">
+    <section id="countdown-screen" class="screen opening">
+      <div class="stars" aria-hidden="true"></div>
+      <p class="eyebrow">A YEAR OF US · 2026</p>
+      <h1>With You<br><em>in 2026</em></h1>
+      <p class="intro">365 days, countless memories, one special person.</p>
+      <div class="fireworks" aria-hidden="true">✦　·　✧　　✦　·　✧</div>
+      <div class="countdown" aria-label="Hitung mundur">
+        <div><strong id="days">--</strong><span>HARI</span></div>
+        <div><strong id="hours">--</strong><span>JAM</span></div>
+        <div><strong id="minutes">--</strong><span>MENIT</span></div>
+        <div><strong id="seconds">--</strong><span>DETIK</span></div>
+      </div>
+      <p id="lock-note" class="lock-note">Cerita kita akan terbuka pada<br><b>1 Januari 2027 · 00.00 WIB</b></p>
+      <button id="unlock-button" class="primary-button hidden" type="button">OPEN OUR 2026 <span>♡</span></button>
+      <p class="tiny-note">Made with love, just for you.</p>
+    </section>
+
+    <section id="album-screen" class="screen hidden">
+      <header class="topbar">
+        <a class="brand" href="#" id="home-link">W<span>·</span>Y</a>
+        <div class="music-control">
+          <button id="music-toggle" class="icon-button" aria-label="Putar atau jeda musik">♫</button>
+          <span id="track-name">Our playlist</span>
+          <button id="next-track" class="icon-button" aria-label="Lagu berikutnya">↗</button>
+        </div>
+      </header>
+
+      <section class="welcome section-wrap">
+        <p class="eyebrow">CHAPTERS OF US</p>
+        <h2>Every month,<br><em>a little piece of forever.</em></h2>
+        <p>Pelan-pelan, mari kita buka kembali cerita yang sudah kita lalui.</p>
+      </section>
+
+      <nav id="month-nav" class="month-nav" aria-label="Pilih bulan"></nav>
+      <section id="memory-section" class="memory-section section-wrap">
+        <div class="month-heading">
+          <div><p class="eyebrow" id="month-kicker">CHAPTER 01</p><h2 id="month-title">January</h2></div>
+          <span id="month-count" class="month-count">01 / 12</span>
+        </div>
+        <div id="photo-grid" class="photo-grid"></div>
+        <article class="memory-note">
+          <span class="note-mark">“</span>
+          <p id="month-message"></p>
+        </article>
+        <div class="month-arrows">
+          <button id="prev-month" class="outline-button" type="button">← Sebelumnya</button>
+          <button id="next-month" class="outline-button" type="button">Berikutnya →</button>
+        </div>
+      </section>
+
+      <section class="playlist-section section-wrap">
+        <p class="eyebrow">SOUNDTRACK OF US</p>
+        <h2>Our little playlist</h2>
+        <p>Lagu-lagu yang ingin kita dengarkan sambil mengingat semuanya.</p>
+        <audio id="audio-player" preload="metadata"></audio>
+        <div class="player-card">
+          <div class="vinyl">♫</div>
+          <div class="player-info"><b id="player-title">Add your first song</b><span id="player-artist">assets/music/</span><div class="progress"><span id="progress-fill"></span></div></div>
+          <button id="player-play" class="icon-button large" type="button">▶</button>
+        </div>
+      </section>
+
+      <section class="flower-section section-wrap">
+        <p class="eyebrow">A GIFT FOR YOU</p>
+        <h2>A bouquet, made by me.</h2>
+        <p>Rangkai bunga digitalmu sendiri. Pilih 5 sampai 10 tangkai.</p>
+        <div class="flower-layout">
+          <div class="bouquet-preview" id="bouquet-preview" aria-label="Pratinjau buket bunga">
+            <svg id="bouquet-svg" viewBox="0 0 340 330" role="img" aria-label="Ilustrasi buket bunga"></svg>
+          </div>
+          <div class="flower-controls">
+            <label>Jenis bunga (boleh pilih beberapa)
+              <select id="flower-types" multiple size="5">
+                <option value="rose" selected>Mawar</option><option value="lily">Lily</option>
+                <option value="chrysanthemum">Krisan</option><option value="carnation">Anyelir</option>
+                <option value="gerbera">Gerbera</option><option value="baby">Baby's breath</option>
+                <option value="aster">Aster pikok</option><option value="eucalyptus">Eucalyptus</option>
+              </select>
+            </label>
+            <label>Jumlah tangkai <output id="stem-output">5</output>
+              <input id="stem-count" type="range" min="5" max="10" value="5">
+            </label>
+            <label>Warna bunga
+              <select id="flower-color">
+                <option value="#c85b70">Rose pink</option><option value="#a8324b">Burgundy</option>
+                <option value="#f0d9d5">Ivory</option><option value="#e6a8b8">Blush</option>
+                <option value="#d7b75b">Butter yellow</option><option value="#9b83b5">Lavender</option>
+                <option value="#ffffff">White</option>
+              </select>
+            </label>
+            <label>Kertas buket
+              <select id="wrap-color">
+                <option value="#d8c4ad">Warm beige</option><option value="#eadde0">Dusty pink</option>
+                <option value="#eee9dc">Ivory</option><option value="#6d263e">Burgundy</option>
+                <option value="#34303a">Midnight</option>
+              </select>
+            </label>
+            <label>Pita
+              <select id="ribbon-color">
+                <option value="#9b314e">Wine red</option><option value="#d49a9f">Dusty rose</option>
+                <option value="#c7a45b">Gold</option><option value="#f1e7d8">Cream</option>
+                <option value="#34303a">Black</option>
+              </select>
+            </label>
+            <button id="random-bouquet" class="primary-button" type="button">Rangkai ulang ✦</button>
+            <button id="save-bouquet" class="outline-button full-width" type="button">Simpan buket sebagai gambar</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="letter-section section-wrap">
+        <p class="eyebrow">ONE LAST THING</p>
+        <h2>Before we begin<br><em>another chapter...</em></h2>
+        <p class="letter-hint">Tuliskan semua hal yang ingin kamu sampaikan. Tidak ada batas karakter.</p>
+        <div class="letter-paper">
+          <label for="final-letter">My letter to you</label>
+          <div id="final-letter" class="letter-text">Isi surat panjangmu di bagian finalLetter dalam file content.js.</div>
+          <p class="letter-sign">With all my heart, ♡</p>
+        </div>
+      </section>
+      <footer><span>WITH YOU IN 2026</span><p>Some moments become memories. Some people become home.</p></footer>
+    </section>
+  </main>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
