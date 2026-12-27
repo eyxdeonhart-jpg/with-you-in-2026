@@ -1,5 +1,5 @@
 window.SITE_CONTENT = {
-  "unlockAt": "2026-12-31T10:00:00.000+00:00",
+  "unlockAt": "2026-12-31T03:00:00.000+00:00",
   "months": [
     {
       "name": "January",
@@ -74,6 +74,6 @@ window.SITE_CONTENT = {
       "photos": []
     }
   ],
-  "finalLetter": "Untuk kamu, yang sudah menjadi bagian dari 2026-ku.\n\nTerima kasih sudah hadir dalam begitu banyak cerita tahun ini. Semoga di tahun yang baru, kita terus belajar memahami, menjaga, dan memilih satu sama lain.\n\nTulis surat panjangmu sendiri di sini. Tidak ada batas karakter dari website ini.\n\nWith love, always. ♡",
+  "finalLetter": "hai sayang, untuk kamu di 2026\n\nmakasih ya udah hadir di hidup aku, meski ada aja masalah dan perihal yang ga mengenakan hati, trus buat kita sama sama cape atas sifat/sikap kita masih masing. semoga kita berdua masih di perkanankan untuk tetap bersama. makasih udah terima aku apa adanya, makasih udah terima posesif dan protektif ku. dann aku minta maaf jikalau aku belum bisa menjadi apa yang kamu mau ya sayang. kamu jangan menyerah untuk mendapatkan hati kedua orang tua ku, dan mungkin di tahun baru tahun ini kita belum bisa merayakan bersamaaa. it's okay, di tahun berikutnya masih adaaa. lagi pun kita punya keluarga masing masing, asalkan mereka masih ada untuk mendampingi kita. dan ga masalah kita utamakan menghabiskan waktu bersama mereka, hehe. seperti kebiasaan ku, aku ngetik ini sambil denger lagunya. ehh iyaa, semogaa di tahun tahun berikutnya kita terus bersama ya sayang, doain aja deh.. siapa tau jodoh!! lewatin terus badainya sama sama ntah apa pun itu. Cape boleh.. tapi kira hrus saling cerita supaya kita ga terus terusan sendiri ngadepinnya. mungkin hanya ini ajaa.. sekali lagi aku mau bilang, terimakasih ya sayang aku.. dann maaf yaa sayaangg",
   "playlist": []
 };
