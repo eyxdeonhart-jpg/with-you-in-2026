@@ -1,139 +1,24 @@
 <!doctype html>
-<html lang="id">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#100d12">
-  <title>With You in 2026</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
-  <main id="app">
-    <section id="countdown-screen" class="screen opening">
-      <div class="stars" aria-hidden="true"></div>
-      <p class="eyebrow">A YEAR OF US · 2026</p>
-      <h1>With You<br><em>in 2026</em></h1>
-      <p class="intro">365 days, countless memories, one special person.</p>
-      <div class="fireworks" aria-hidden="true">✦　·　✧　　✦　·　✧</div>
-      <div class="countdown" aria-label="Hitung mundur">
-        <div><strong id="days">--</strong><span>HARI</span></div>
-        <div><strong id="hours">--</strong><span>JAM</span></div>
-        <div><strong id="minutes">--</strong><span>MENIT</span></div>
-        <div><strong id="seconds">--</strong><span>DETIK</span></div>
-      </div>
-      <p id="lock-note" class="lock-note">Cerita kita akan terbuka pada<br><b>1 Januari 2027 · 00.00 WIB</b></p>
-      <button id="unlock-button" class="primary-button hidden" type="button">OPEN OUR 2026 <span>♡</span></button>
-      <p class="tiny-note">Made with love, just for you.</p>
-    </section>
-
-    <section id="album-screen" class="screen hidden">
-      <header class="topbar">
-        <a class="brand" href="#" id="home-link">W<span>·</span>Y</a>
-        <div class="music-control">
-          <button id="music-toggle" class="icon-button" aria-label="Putar atau jeda musik">♫</button>
-          <span id="track-name">Our playlist</span>
-          <button id="next-track" class="icon-button" aria-label="Lagu berikutnya">↗</button>
-        </div>
-      </header>
-
-      <section class="welcome section-wrap">
-        <p class="eyebrow">CHAPTERS OF US</p>
-        <h2>Every month,<br><em>a little piece of forever.</em></h2>
-        <p>Pelan-pelan, mari kita buka kembali cerita yang sudah kita lalui.</p>
-      </section>
-
-      <nav id="month-nav" class="month-nav" aria-label="Pilih bulan"></nav>
-      <section id="memory-section" class="memory-section section-wrap">
-        <div class="month-heading">
-          <div><p class="eyebrow" id="month-kicker">CHAPTER 01</p><h2 id="month-title">January</h2></div>
-          <span id="month-count" class="month-count">01 / 12</span>
-        </div>
-        <div id="photo-grid" class="photo-grid"></div>
-        <article class="memory-note">
-          <span class="note-mark">“</span>
-          <p id="month-message"></p>
-        </article>
-        <div class="month-arrows">
-          <button id="prev-month" class="outline-button" type="button">← Sebelumnya</button>
-          <button id="next-month" class="outline-button" type="button">Berikutnya →</button>
-        </div>
-      </section>
-
-      <section class="playlist-section section-wrap">
-        <p class="eyebrow">SOUNDTRACK OF US</p>
-        <h2>Our little playlist</h2>
-        <p>Lagu-lagu yang ingin kita dengarkan sambil mengingat semuanya.</p>
-        <audio id="audio-player" preload="metadata"></audio>
-        <div class="player-card">
-          <div class="vinyl">♫</div>
-          <div class="player-info"><b id="player-title">Add your first song</b><span id="player-artist">assets/music/</span><div class="progress"><span id="progress-fill"></span></div></div>
-          <button id="player-play" class="icon-button large" type="button">▶</button>
-        </div>
-      </section>
-
-      <section class="flower-section section-wrap">
-        <p class="eyebrow">A GIFT FOR YOU</p>
-        <h2>A bouquet, made by me.</h2>
-        <p>Rangkai bunga digitalmu sendiri. Pilih 5 sampai 10 tangkai.</p>
-        <div class="flower-layout">
-          <div class="bouquet-preview" id="bouquet-preview" aria-label="Pratinjau buket bunga">
-            <svg id="bouquet-svg" viewBox="0 0 340 330" role="img" aria-label="Ilustrasi buket bunga"></svg>
-          </div>
-          <div class="flower-controls">
-            <label>Jenis bunga (boleh pilih beberapa)
-              <select id="flower-types" multiple size="5">
-                <option value="rose" selected>Mawar</option><option value="lily">Lily</option>
-                <option value="chrysanthemum">Krisan</option><option value="carnation">Anyelir</option>
-                <option value="gerbera">Gerbera</option><option value="baby">Baby's breath</option>
-                <option value="aster">Aster pikok</option><option value="eucalyptus">Eucalyptus</option>
-              </select>
-            </label>
-            <label>Jumlah tangkai <output id="stem-output">5</output>
-              <input id="stem-count" type="range" min="5" max="10" value="5">
-            </label>
-            <label>Warna bunga
-              <select id="flower-color">
-                <option value="#c85b70">Rose pink</option><option value="#a8324b">Burgundy</option>
-                <option value="#f0d9d5">Ivory</option><option value="#e6a8b8">Blush</option>
-                <option value="#d7b75b">Butter yellow</option><option value="#9b83b5">Lavender</option>
-                <option value="#ffffff">White</option>
-              </select>
-            </label>
-            <label>Kertas buket
-              <select id="wrap-color">
-                <option value="#d8c4ad">Warm beige</option><option value="#eadde0">Dusty pink</option>
-                <option value="#eee9dc">Ivory</option><option value="#6d263e">Burgundy</option>
-                <option value="#34303a">Midnight</option>
-              </select>
-            </label>
-            <label>Pita
-              <select id="ribbon-color">
-                <option value="#9b314e">Wine red</option><option value="#d49a9f">Dusty rose</option>
-                <option value="#c7a45b">Gold</option><option value="#f1e7d8">Cream</option>
-                <option value="#34303a">Black</option>
-              </select>
-            </label>
-            <button id="random-bouquet" class="primary-button" type="button">Rangkai ulang ✦</button>
-            <button id="save-bouquet" class="outline-button full-width" type="button">Simpan buket sebagai gambar</button>
-          </div>
-        </div>
-      </section>
-
-      <section class="letter-section section-wrap">
-        <p class="eyebrow">ONE LAST THING</p>
-        <h2>Before we begin<br><em>another chapter...</em></h2>
-        <p class="letter-hint">Tuliskan semua hal yang ingin kamu sampaikan. Tidak ada batas karakter.</p>
-        <div class="letter-paper">
-          <label for="final-letter">My letter to you</label>
-          <div id="final-letter" class="letter-text">Isi surat panjangmu di bagian finalLetter dalam file content.js.</div>
-          <p class="letter-sign">With all my heart, ♡</p>
-        </div>
-      </section>
-      <footer><span>WITH YOU IN 2026</span><p>Some moments become memories. Some people become home.</p></footer>
-    </section>
-  </main>
-  <script src="content.js"></script>
-  <script src="app.js"></script>
-</body>
-</html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#eee4d3"><title>365 Days With You</title>
+<style>
+:root{--paper:#f4ead8;--ink:#493b32;--muted:#8d7967;--line:#cdbba2;--rose:#a86f68}*{box-sizing:border-box}body{margin:0;background:#d8c8b1;color:var(--ink);font-family:Georgia,serif}.shell{max-width:980px;margin:24px auto;padding:0 14px}.book{background:var(--paper);min-height:90vh;border:1px solid #c7b49a;box-shadow:0 18px 50px #3c2c2020}.top{display:flex;justify-content:space-between;align-items:center;padding:15px 20px;border-bottom:1px solid var(--line);gap:8px}.brand,.eyebrow,.num{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--muted)}button{cursor:pointer;font:inherit}.btn{border:1px solid var(--line);background:#f8f0e3;color:var(--ink);padding:9px 13px}.primary{background:#76564b;color:white;border:0;padding:12px 18px}.page{display:none;padding:clamp(24px,6vw,62px);min-height:650px}.page.active{display:block}.cover{min-height:700px;text-align:center;display:none;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(135deg,#f5ebd9,#ead9c1)}.cover.active{display:flex}.cover h1{font-size:clamp(45px,8vw,78px);font-weight:400;line-height:1;margin:20px 0;color:#61473d}.sub{font-style:italic;color:var(--muted);font-size:17px}.flower{font-size:42px;margin:10px}.head{text-align:center;margin-bottom:25px}.num{color:var(--rose)}h2{font-size:clamp(32px,5vw,48px);font-weight:400;margin:10px 0}.story{font-size:17px;line-height:1.85;white-space:pre-wrap;max-width:720px;margin:25px auto}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:760px;margin:25px auto}.photo{aspect-ratio:4/5;background:#e8dcc9;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;color:#9b8873;text-align:center}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.monthnav{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:18px;margin-top:30px}.final{text-align:center;min-height:680px;display:none;flex-direction:column;justify-content:center;align-items:center}.final.active{display:flex}.finalmsg{white-space:pre-wrap;line-height:1.9;max-width:620px;font-size:18px}.bouquet{font-size:75px;margin:20px}.foot{text-align:center;border-top:1px solid var(--line);padding:17px;color:var(--muted);font-size:11px;letter-spacing:2px}.modal{display:none;position:fixed;inset:0;background:#211a16aa;z-index:5;overflow:auto;padding:15px}.modal.open{display:block}.panel{max-width:720px;margin:20px auto;background:var(--paper);padding:22px}.field{margin:13px 0}.field label{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}.field input,.field textarea,.field select{width:100%;padding:11px;border:1px solid var(--line);background:#fffaf1;color:var(--ink)}textarea{min-height:90px}.hint{font-size:12px;line-height:1.6;color:var(--muted)}.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.spotify{max-width:600px;margin:20px auto}.spotify iframe{width:100%;height:152px;border:0}@media(max-width:600px){.shell{margin:0;padding:0}.book{border:0}.page{padding:26px 18px}.cover{min-height:calc(100vh - 100px)}.gallery{grid-template-columns:repeat(2,1fr)}.story{font-size:16px}.brand{font-size:9px}}
+</style></head><body><div class="shell"><main class="book">
+<div class="top"><div class="brand">A little book of us · 2026</div><span></span></div>
+<section class="page cover active" id="cover"><div class="eyebrow">A year made of little moments</div><div class="flower">✿</div><h1>365 Days<br>With You</h1><div class="sub">our little story, written in memories.</div><button class="primary" onclick="go(1)">OPEN OUR STORY →</button><p class="hint">January — December 2026</p></section>
+<div id="months"></div>
+<section class="page final" id="final"><div class="eyebrow">The last page, not the last chapter</div><div class="bouquet">💐</div><h2>To my favorite person</h2><div class="finalmsg" id="finalText"></div><p class="sub">with love, always ♡</p><div class="monthnav"><button class="btn" onclick="go(12)">← December</button><button class="btn" onclick="go(0)">Back to cover ↑</button></div></section>
+<div class="foot">MADE WITH LOVE · 365 DAYS WITH YOU</div></main></div>
+<script>
+const names=['January','February','March','April','May','June','July','August','September','October','November','December'];
+let data=names.map(n=>({title:n,subtitle:'A little chapter of our story',story:'Tuliskan kenangan kecil kalian di bulan ini. Setiap momen sederhana juga layak disimpan di sini.',photos:[]}));
+let finalMessage='Thank you for being part of my 365 days. If I could choose again, I would still choose you — in every little moment, in every season, and in every version of our story.';
+let spotifyUrl='',current=0; let published=false;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function spotifyEmbed(url){let m=(url||'').match(/spotify\.com\/(track|album|playlist|episode|show)\/([A-Za-z0-9]+)/);return m?`<div class="spotify"><iframe src="https://open.spotify.com/embed/${m[1]}/${m[2]}" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>`:''}
+function build(){let host=document.getElementById('months');host.innerHTML='';data.forEach((m,i)=>{let s=document.createElement('section');s.className='page';s.id='m'+(i+1);let pics=m.photos.slice(0,5);s.innerHTML=`<div class="head"><div class="num">Chapter ${String(i+1).padStart(2,'0')} · 2026</div><h2>${esc(m.title)}</h2><div class="sub">${esc(m.subtitle)}</div></div>${m.story?`<div class="story">${esc(m.story)}</div>`:''}${m.quote?`<blockquote class="story" style="text-align:center;font-style:italic;color:var(--rose)">${esc(m.quote)}</blockquote>`:''}${pics.length?`<div class="gallery">${pics.map((src,j)=>`<div class="photo"><img src="${esc(src)}" alt="Memory ${j+1}"></div>`).join('')}</div>`:''}${spotifyEmbed(m.spotify)}<div class="monthnav"><button class="btn" onclick="go(${i})">← ${i?names[i-1]:'Cover'}</button><button class="btn" onclick="go(${i+2})">${i===11?'Last page':names[i+1]+' →'}</button></div>`;host.appendChild(s)});document.getElementById('finalText').textContent=finalMessage}
+function go(n){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));if(n===0)document.getElementById('cover').classList.add('active');else if(n<=12)document.getElementById('m'+n).classList.add('active');else document.getElementById('final').classList.add('active');current=n;window.scrollTo(0,0)}
+build();
+function statusText(t){document.getElementById('status').textContent=t}
+function downloadSite(){let source='<!doctype html>\\n'+document.documentElement.outerHTML;source=source.replace(/let data=names\.map\(n=>\(\{title:n,subtitle:'A little chapter of our story',story:'Tuliskan kenangan kecil kalian di bulan ini\. Setiap momen sederhana juga layak disimpan di sini\.',photos:\[\]\}\)\);/, 'let data='+JSON.stringify(data)+';');source=source.replace(/let finalMessage='Thank you for being part of my 365 days\. If I could choose again, I would still choose you — in every little moment, in every season, and in every version of our story\.';/, 'let finalMessage='+JSON.stringify(finalMessage)+';');source=source.replace("let spotifyUrl='',current=0; let published=false;",'let spotifyUrl='+JSON.stringify(spotifyUrl)+',current=0;');let blob=new Blob([source],{type:'text/html;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='index.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);statusText('File index.html terbaru diunduh. Unggah file ini ke Netlify untuk memperbarui website publik.')}
+fetch('/api/scrapbook').then(r=>{if(!r.ok)throw Error();return r.json()}).then(v=>{if(v.months)data=v.months;if(v.finalMessage)finalMessage=v.finalMessage;build();go(0)}).catch(()=>{document.getElementById('months').innerHTML='<p class=story>Kenangan belum tersedia. Silakan buka lagi nanti.</p>'});
+</script></body></html>

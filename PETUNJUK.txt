@@ -1,0 +1,6 @@
+365 Days With You — Vercel
+1. Ganti index.html, editor.html, package.json di GitHub dengan versi ini.
+2. Tambahkan api/scrapbook.js dan vercel.json di root repository.
+3. Hubungkan Vercel Blob store ke project, buat EDITOR_PASSWORD di Environment Variables (Production), lalu deploy ulang.
+4. Preview / ; editor /editor.html. Password hanya dibutuhkan untuk menyimpan/mengunggah, GET publik.
+5. Data dan foto publik, jangan unggah informasi rahasia. Penghapusan foto dari editor tidak menghapus file Blob fisik. Belum diuji pada akun Vercel nyata.
